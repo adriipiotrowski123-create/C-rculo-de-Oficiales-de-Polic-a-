@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Círculo de Oficiales - Policía de Misiones</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#eef7fd;
+    color:#1d2b36;
+    line-height:1.6;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(33,98,150,.95);
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+nav h2{
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+    font-weight:bold;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url('frente.jpeg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:23px;
+    max-width:850px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#4ab3ff;
+    color:white;
+    padding:14px 30px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:85px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.titulo h2{
+    font-size:40px;
+    color:#216296;
+}
+
+.info{
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    width:180px;
+    display:block;
+    margin:0 auto 25px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:22px;
+}
+
+.card{
+    background:white;
+    padding:28px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.placeholder{
+    background:#d9edf9;
+    border:3px dashed #6dbcf7;
+    height:320px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:15px;
+    font-size:20px;
+    color:#216296;
+    text-align:center;
+    padding:20px;
+}
+
+footer{
+    background:#216296;
+    color:white;
+    text-align:center;
+    padding:45px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+nav{
+    flex-direction:column;
+    gap:10px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Círculo de Oficiales</h2>
+
+    <div>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#finca">Finca</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<section class="hero" id="inicio">
+    <div>
+        <h1>CÍRCULO DE OFICIALES<br>POLICÍA DE MISIONES</h1>
+
+        <p>
+        Hospedaje seguro, cómodo y accesible destinado al personal policial,
+        socios e invitados, con atención y guardia permanente las 24 horas.
+        </p>
+
+        <a class="btn" href="https://wa.me/543764388377">
+        Reservas y consultas
+        </a>
+    </div>
+</section>
+
+<section>
+
+    <div class="titulo">
+        <h2>Quiénes Somos</h2>
+    </div>
+
+    <div class="info">
+
+        <img class="logo" src="logo.jpeg" alt="Logo">
+
+        <p>
+        El Círculo de Oficiales de la Policía de Misiones brinda un espacio de alojamiento
+        pensado para ofrecer comodidad, tranquilidad y seguridad al personal policial,
+        socios e invitados.
+        </p>
+
+        <br>
+
+        <p>
+        Contamos con convenios con distintas provincias para recibir alojados a costos accesibles,
+        además de atención personalizada y guardia activa durante las 24 horas.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="servicios">
+
+    <div class="titulo">
+        <h2>Servicios del Alojamiento</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">🛏️ 14 habitaciones</div>
+        <div class="card">📶 Wifi</div>
+        <div class="card">🍽️ Comedor</div>
+        <div class="card">🍳 Cocina equipada</div>
+        <div class="card">🚿 Baños</div>
+        <div class="card">🛡️ Guardia las 24 hs</div>
+        <div class="card">🤝 Convenios con otras provincias</div>
+        <div class="card">🎉 Salón de eventos</div>
+
+    </div>
+
+</section>
+
+<section id="finca">
+
+    <div class="titulo">
+        <h2>Finca de Oficiales</h2>
+    </div>
+
+    <div class="info">
+
+        <p>
+        También contamos con la Finca de Oficiales, un espacio recreativo y de descanso
+        ideal para disfrutar en familia y realizar eventos.
+        </p>
+
+        <br>
+
+        <div class="cards">
+
+            <div class="card">🏡 Cabañas</div>
+            <div class="card">🏊 Piletas para niños y adultos</div>
+            <div class="card">🎉 Salón para eventos</div>
+            <div class="card">🌳 Quinchos</div>
+            <div class="card">⚽ Cancha de fútbol</div>
+            <div class="card">🚗 Estacionamiento</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="galeria">
+
+    <div class="titulo">
+        <h2>Galería de Fotos</h2>
+    </div>
+
+    <div class="galeria">
+
+        <img src="frente.jpeg" alt="Frente">
+        <img src="salon.jpeg" alt="Salón">
+
+        <div class="placeholder">
+            Espacio para agregar más fotos<br>
+            de habitaciones, finca y eventos
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contacto">
+
+    <div class="titulo">
+        <h2>Contacto</h2>
+    </div>
+
+    <div class="info">
+
+        <p><strong>📍 Dirección:</strong> Rademacher 2789, Posadas - Misiones</p>
+
+        <br>
+
+        <p><strong>📞 Teléfono:</strong> 3764-388377</p>
+
+        <br>
+
+        <p><strong>🕐 Atención:</strong> Guardia y recepción las 24 horas</p>
+
+        <br>
+
+        <a class="btn" href="https://wa.me/543764388377">
+        Contactar por WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>CÍRCULO DE OFICIALES - POLICÍA DE MISIONES</h3>
+
+    <p>
+    Hospedaje · Eventos · Finca de Oficiales · Convenios Provinciales
+    </p>
+
+</footer>
+
+</body>
+</html>
